@@ -9,3 +9,13 @@ Proposition de refonte du site de l'ESJ Lille. Maquette de travail, non officiel
 - `noindex` via balise meta, `robots.txt` et en-tête `X-Robots-Tag` (`public/_headers`)
 
 Cloudflare Pages : preset None, commande de build vide, dossier de sortie `public`.
+
+## Arborescence (23 pages)
+
+Accueil · Formations (Académie, Licences pro, Diplôme généraliste, Prépas, À distance, Formation continue, Stages jeunes) · L'école, Équipe, Vie étudiante · International · Entreprises · Actualités + article · Agenda + événement · Contact · Soutenir · Mentions légales, Données personnelles, Accessibilité.
+
+Les passages surlignés en jaune (`.a-verifier`) sont à compléter ou confirmer par la communication.
+
+## Redirections
+
+`public/_redirects` liste la correspondance entre les anciennes URL de esj-lille.fr et la nouvelle arborescence (301). À reprendre tel quel au moment de la bascule.

@@ -364,3 +364,23 @@ h3{font-family:var(--display);font-weight:600;letter-spacing:.01em}
 .soutien{background:var(--beige);color:var(--texte)}
 .soutien h2{color:var(--encre)}
 .soutien p{color:var(--texte)}
+
+/* ===== Pages complètes ===== */
+.a-verifier{background:#FDC425;background:rgba(253,196,37,.45);color:var(--texte);padding:1px 6px;font-family:var(--sans);font-size:.92em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.h-groupe{font-size:clamp(22px,2.2vw,28px);margin:0 0 20px;padding-left:16px;border-left:6px solid var(--rouge)}
+.annuaire-groupes section{margin-bottom:56px}
+.annuaire{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
+.annuaire li{display:flex;gap:16px;align-items:flex-start;background:#fff;padding:20px;border-top:4px solid var(--encre)}
+.annuaire .ph{width:64px;height:64px;min-height:0;border-radius:50%;flex-shrink:0}
+.annuaire li > div:last-child{display:flex;flex-direction:column;gap:3px;font-size:15px;min-width:0}
+.annuaire strong{font-family:var(--display);font-size:19px;color:var(--encre);font-weight:600}
+.annuaire a{color:var(--texte);overflow-wrap:anywhere}
+.contact-grille{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:start}
+.adresse{font-style:normal;font-size:19px;line-height:1.6;margin-bottom:16px;color:var(--encre)}
+@media (max-width:860px){.contact-grille{grid-template-columns:1fr}}
+.evt.passe{opacity:.6}
+.comparatif td,.comparatif th{padding-right:16px}
+.comparatif td:last-child{white-space:normal}
+.comparatif{min-width:640px}
+.page-head .lede:empty{display:none}
+.wrap.section{padding-left:var(--gut);padding-right:var(--gut)}

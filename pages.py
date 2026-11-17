@@ -7,8 +7,8 @@ INDEX = """
       <div class="hero-texte">
         <p class="lede">L'ESJ Lille forme des journalistes exigeants et libres. Une école associative, indépendante et à but non lucratif, reconnue par la profession.</p>
         <div class="actions">
-          <a class="btn btn-rouge" href="#formations">Voir les formations</a>
-          <a class="btn" href="#agenda">Venir nous rencontrer</a>
+          <a class="btn btn-rouge" href="formations.html">Voir les formations</a>
+          <a class="btn" href="agenda.html">Venir nous rencontrer</a>
         </div>
       </div>
       <div class="ph" role="img" aria-label="Photo à venir"><span>Photo à venir : étudiants en reportage, ou façade de l'école</span></div>
@@ -23,7 +23,7 @@ INDEX = """
       <h2 id="jpo-titre">Journée portes ouvertes</h2>
       <p>De 9 h à 17 h au 50 rue Gauthier-de-Châtillon. Rencontrez l'équipe pédagogique et les étudiants, visitez les studios. Une session en ligne a lieu le 12 décembre.</p>
     </div>
-    <a class="btn btn-blanc" href="#">S'inscrire à la journée</a>
+    <a class="btn btn-blanc" href="evenement.html">S'inscrire à la journée</a>
   </div>
 </section>
 
@@ -31,15 +31,15 @@ INDEX = """
   <div class="wrap">
     <div class="section-head">
       <h2 class="encart" id="f-titre">Choisir sa formation</h2>
-      <a class="lien" href="formation-diplome-generaliste.html">Toutes les formations</a>
+      <a class="lien" href="formations.html">Toutes les formations</a>
     </div>
     <div class="parcours">
-      <a href="#"><img src="img/icones/academie.webp" alt=""><span class="niveau">Après le bac</span><div><h3>Académie ESJ Lille</h3><p>Préparer les concours des écoles de journalisme, avec l'Université de Lille.</p></div><span class="format">À Lille</span><span class="fl" aria-hidden="true">›</span></a>
-      <a href="#"><img src="img/icones/proxi.webp" alt=""><span class="niveau">Bac +3</span><div><h3>Licences professionnelles</h3><p>Journalisme de sport, journalisme de proximité à Lille et à Nancy.</p></div><span class="format">En alternance</span><span class="fl" aria-hidden="true">›</span></a>
-      <a href="formation-diplome-generaliste.html"><img src="img/icones/master.webp" alt=""><span class="niveau">Bac +5</span><div><h3>Diplôme généraliste, grade master</h3><p>Deux ans, six spécialisations, double diplôme avec Sciences Po Lille.</p></div><span class="format">75 étudiants par promotion</span><span class="fl" aria-hidden="true">›</span></a>
-      <a href="#"><img src="img/icones/edc.webp" alt=""><span class="niveau">Prépas</span><div><h3>Concours et oraux</h3><p>Prépa égalité des chances, prépa hybride, téléprépa, coaching des oraux.</p></div><span class="format">Sur place ou à distance</span><span class="fl" aria-hidden="true">›</span></a>
-      <a href="#"><img src="img/icones/multimedias.webp" alt=""><span class="niveau">À distance</span><div><h3>Formations en ligne</h3><p>Journalisme multimédia, climat et médias, management des médias.</p></div><span class="format">À votre rythme</span><span class="fl" aria-hidden="true">›</span></a>
-      <a href="#"><img src="img/icones/telepreparation.webp" alt=""><span class="niveau">Professionnels</span><div><h3>Formation continue</h3><p>Stages courts, VAE, accompagnement au financement.</p></div><span class="format">Toute l'année</span><span class="fl" aria-hidden="true">›</span></a>
+      <a href="academie.html"><img src="img/icones/academie.webp" alt=""><span class="niveau">Après le bac</span><div><h3>Académie ESJ Lille</h3><p>Préparer les concours des écoles de journalisme, avec l'Université de Lille.</p></div><span class="format">À Lille</span><span class="fl" aria-hidden="true">›</span></a>
+      <a href="licences-pro.html"><img src="img/icones/proxi.webp" alt=""><span class="niveau">Bac +3</span><div><h3>Licences professionnelles</h3><p>Journalisme de sport, journalisme de proximité à Lille et à Nancy.</p></div><span class="format">En alternance</span><span class="fl" aria-hidden="true">›</span></a>
+      <a href="diplome-generaliste.html"><img src="img/icones/master.webp" alt=""><span class="niveau">Bac +5</span><div><h3>Diplôme généraliste, grade master</h3><p>Deux ans, six spécialisations, double diplôme avec Sciences Po Lille.</p></div><span class="format">75 étudiants par promotion</span><span class="fl" aria-hidden="true">›</span></a>
+      <a href="prepas.html"><img src="img/icones/edc.webp" alt=""><span class="niveau">Prépas</span><div><h3>Concours et oraux</h3><p>Prépa égalité des chances, prépa hybride, téléprépa, coaching des oraux.</p></div><span class="format">Sur place ou à distance</span><span class="fl" aria-hidden="true">›</span></a>
+      <a href="formations-a-distance.html"><img src="img/icones/multimedias.webp" alt=""><span class="niveau">À distance</span><div><h3>Formations en ligne</h3><p>Journalisme multimédia, climat et médias, management des médias.</p></div><span class="format">À votre rythme</span><span class="fl" aria-hidden="true">›</span></a>
+      <a href="formation-continue.html"><img src="img/icones/telepreparation.webp" alt=""><span class="niveau">Professionnels</span><div><h3>Formation continue</h3><p>Stages courts, VAE, accompagnement au financement.</p></div><span class="format">Toute l'année</span><span class="fl" aria-hidden="true">›</span></a>
     </div>
   </div>
 </section>
@@ -92,13 +92,13 @@ INDEX = """
   <div class="wrap">
     <div class="section-head">
       <h2 class="encart" id="g-titre">Agenda</h2>
-      <a class="lien" href="#">Tout l'agenda</a>
+      <a class="lien" href="agenda.html">Tout l'agenda</a>
     </div>
     <div class="agenda">
       <a class="evt" href="article.html"><time datetime="2026-11-23">23<small>novembre 2026</small></time><h3>Conférence de Zeinab Badawi</h3><p>17 h, grand amphithéâtre</p></a>
-      <a class="evt important" href="#"><time datetime="2026-11-28">28<small>novembre 2026</small></time><h3>Journée portes ouvertes</h3><p>9 h à 17 h, à l'école</p></a>
-      <a class="evt" href="#"><time datetime="2026-12-12">12<small>décembre 2026</small></time><h3>Journée portes ouvertes en ligne</h3><p>9 h à 13 h 15</p></a>
-      <a class="evt" href="#"><time datetime="2027-01-14">14<small>janvier 2027</small></time><h3>Salon du Lycéen et de l'Étudiant</h3><p>9 h à 18 h, Lille Grand Palais</p></a>
+      <a class="evt important" href="evenement.html"><time datetime="2026-11-28">28<small>novembre 2026</small></time><h3>Journée portes ouvertes</h3><p>9 h à 17 h, à l'école</p></a>
+      <a class="evt" href="agenda.html"><time datetime="2026-12-12">12<small>décembre 2026</small></time><h3>Journée portes ouvertes en ligne</h3><p>9 h à 13 h 15</p></a>
+      <a class="evt" href="agenda.html"><time datetime="2027-01-14">14<small>janvier 2027</small></time><h3>Salon du Lycéen et de l'Étudiant</h3><p>9 h à 18 h, Lille Grand Palais</p></a>
     </div>
   </div>
 </section>
@@ -123,14 +123,14 @@ INDEX = """
       <h2 id="s-titre">Soutenir une école de journalisme indépendante</h2>
       <p>L'ESJ Lille vit de ses étudiants, de ses partenaires et de ses donateurs. Un don ou la taxe d'apprentissage financent les bourses, le matériel et la Prépa égalité des chances.</p>
     </div>
-    <div class="actions"><a class="btn btn-rouge" href="#">Faire un don</a><a class="btn" href="#">Entreprises</a></div>
+    <div class="actions"><a class="btn btn-rouge" href="soutenir.html">Faire un don</a><a class="btn" href="entreprises.html">Entreprises</a></div>
   </div>
 </section>
 """
 
 FORMATION = """
 <div class="wrap">
-  <p class="fil"><a href="index.html">Accueil</a> › <a href="index.html#formations">Formations</a> › Diplôme généraliste</p>
+  <p class="fil"><a href="index.html">Accueil</a> › <a href="formations.html">Formations</a> › Diplôme généraliste</p>
   <header class="page-head">
     <p class="muted" style="margin:0">Bac +5, grade master</p>
     <h1>Diplôme généraliste de journalisme</h1>
@@ -290,7 +290,7 @@ ARTICLE = """
 
 PAGES = [
     ("index.html", "ESJ Lille, École supérieure de journalisme de Lille", "École de journalisme associative et indépendante, reconnue par la profession depuis 1924.", "", INDEX),
-    ("formation-diplome-generaliste.html", "Diplôme généraliste de journalisme, grade master | ESJ Lille", "Deux ans, six spécialisations, double diplôme avec Sciences Po Lille.", "formations", FORMATION),
+    ("diplome-generaliste.html", "Diplôme généraliste de journalisme, grade master | ESJ Lille", "Deux ans, six spécialisations, double diplôme avec Sciences Po Lille.", "formations", FORMATION),
     ("actualites.html", "Actualités | ESJ Lille", "Les actualités de l'École supérieure de journalisme de Lille.", "actus", ACTUS),
     ("article.html", "Zeinab Badawi à l'ESJ Lille | ESJ Lille", "Conférence de Zeinab Badawi le 23 novembre 2026.", "actus", ARTICLE),
 ]

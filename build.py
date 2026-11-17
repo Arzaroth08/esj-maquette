@@ -4,11 +4,11 @@ from pathlib import Path
 OUT = Path(__file__).parent / "public"
 
 NAV = [
-    ("L'école", "index.html#ecole", "ecole"),
-    ("Formations", "formation-diplome-generaliste.html", "formations"),
-    ("Formation continue", "index.html#formations", "fc"),
+    ("L'école", "ecole.html", "ecole"),
+    ("Formations", "formations.html", "formations"),
+    ("Formation continue", "formation-continue.html", "fc"),
     ("Actualités", "actualites.html", "actus"),
-    ("Agenda", "index.html#agenda", "agenda"),
+    ("Agenda", "agenda.html", "agenda"),
 ]
 
 
@@ -27,7 +27,7 @@ def header(active):
     <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Navigation principale">
 {links}
-      <a class="btn btn-rouge" href="formation-diplome-generaliste.html#admission">Candidater</a>
+      <a class="btn btn-rouge" href="formations.html">Candidater</a>
     </nav>
   </div>
 </header>"""
@@ -43,23 +43,23 @@ FOOTER = """<footer class="site-footer">
       <div>
         <h3>Se former</h3>
         <ul>
-          <li><a href="#">Académie ESJ Lille</a></li>
-          <li><a href="#">Licences professionnelles</a></li>
-          <li><a href="formation-diplome-generaliste.html">Diplôme généraliste</a></li>
-          <li><a href="#">Prépas et concours</a></li>
-          <li><a href="#">Formations à distance</a></li>
-          <li><a href="#">Formation continue</a></li>
+          <li><a href="academie.html">Académie ESJ Lille</a></li>
+          <li><a href="licences-pro.html">Licences professionnelles</a></li>
+          <li><a href="diplome-generaliste.html">Diplôme généraliste</a></li>
+          <li><a href="prepas.html">Prépas et concours</a></li>
+          <li><a href="formations-a-distance.html">Formations à distance</a></li>
+          <li><a href="formation-continue.html">Formation continue</a></li>
         </ul>
       </div>
       <div>
         <h3>L'école</h3>
         <ul>
-          <li><a href="#">Histoire et valeurs</a></li>
-          <li><a href="#">Équipe et formateurs</a></li>
-          <li><a href="#">Vie étudiante</a></li>
-          <li><a href="#">Entreprises et alternance</a></li>
-          <li><a href="#">Presse</a></li>
-          <li><a href="#">Nous rejoindre</a></li>
+          <li><a href="ecole.html">L'école</a></li>
+          <li><a href="equipe.html">Équipe et contacts</a></li>
+          <li><a href="vie-etudiante.html">Vie étudiante</a></li>
+          <li><a href="entreprises.html">Entreprises et alternance</a></li>
+          <li><a href="international.html">International</a></li>
+          <li><a href="contact.html">Contact et accès</a></li>
         </ul>
       </div>
       <div>
@@ -70,13 +70,13 @@ FOOTER = """<footer class="site-footer">
           <li><a href="#">YouTube</a></li>
           <li><a href="#">TikTok</a></li>
           <li><a href="#">Lettre d'information</a></li>
-          <li><a href="#">Faire un don</a></li>
+          <li><a href="soutenir.html">Faire un don</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bas">
       <span>Association loi 1901, reconnue par la profession. Certifiée Qualiopi.</span>
-      <span><a href="#">Mentions légales</a> &nbsp; <a href="#">Données personnelles</a> &nbsp; <a href="#">Accessibilité</a></span>
+      <span><a href="mentions-legales.html">Mentions légales</a> &nbsp; <a href="donnees-personnelles.html">Données personnelles</a> &nbsp; <a href="accessibilite.html">Accessibilité</a></span>
     </div>
   </div>
 </footer>
@@ -109,7 +109,7 @@ def page(fname, title, desc, active, body):
 
 
 if __name__ == "__main__":
-    import pages
-    for args in pages.PAGES:
+    import pages, pages2
+    for args in pages.PAGES + pages2.PAGES2:
         page(*args)
     print("ok", [p[0] for p in pages.PAGES])
