@@ -1,10 +1,11 @@
 INDEX = """
 <section class="hero">
   <div class="wrap">
-    <h1>Pour un journalisme de faits et de fond.</h1>
+    <p class="kicker">Depuis 1924</p>
+    <h1>Pour un journalisme de faits et de fond</h1>
     <div class="hero-bas">
       <div class="hero-texte">
-        <p class="lede">Depuis 1924, l'ESJ Lille forme des journalistes exigeants et libres. Une école associative, indépendante et à but non lucratif, reconnue par la profession.</p>
+        <p class="lede">L'ESJ Lille forme des journalistes exigeants et libres. Une école associative, indépendante et à but non lucratif, reconnue par la profession.</p>
         <div class="actions">
           <a class="btn btn-rouge" href="#formations">Voir les formations</a>
           <a class="btn" href="#agenda">Venir nous rencontrer</a>
@@ -15,7 +16,7 @@ INDEX = """
   </div>
 </section>
 
-<section class="jpo" aria-labelledby="jpo-titre" style="margin-top:clamp(48px,6vw,80px)">
+<section class="jpo" aria-labelledby="jpo-titre">
   <div class="wrap">
     <p class="jpo-date">28<small>novembre 2026</small></p>
     <div>
@@ -29,21 +30,21 @@ INDEX = """
 <section class="section" id="formations" aria-labelledby="f-titre">
   <div class="wrap">
     <div class="section-head">
-      <h2 id="f-titre">Choisir sa formation</h2>
+      <h2 class="encart" id="f-titre">Choisir sa formation</h2>
       <a class="lien" href="formation-diplome-generaliste.html">Toutes les formations</a>
     </div>
     <div class="parcours">
-      <a href="#"><span class="niveau">Après le bac</span><div><h3>Académie ESJ Lille</h3><p>Préparer les concours des écoles de journalisme, avec l'Université de Lille.</p></div><span class="format">À Lille</span><span class="fl" aria-hidden="true">›</span></a>
-      <a href="#"><span class="niveau">Bac +3</span><div><h3>Licences professionnelles</h3><p>Journalisme de sport, journalisme de proximité à Lille et à Nancy.</p></div><span class="format">En alternance</span><span class="fl" aria-hidden="true">›</span></a>
-      <a href="formation-diplome-generaliste.html"><span class="niveau">Bac +5</span><div><h3>Diplôme généraliste, grade master</h3><p>Deux ans, six spécialisations, double diplôme avec Sciences Po Lille.</p></div><span class="format">75 étudiants par promotion</span><span class="fl" aria-hidden="true">›</span></a>
-      <a href="#"><span class="niveau">Prépas</span><div><h3>Concours et oraux</h3><p>Prépa égalité des chances, prépa hybride, téléprépa, coaching des oraux.</p></div><span class="format">Sur place ou à distance</span><span class="fl" aria-hidden="true">›</span></a>
-      <a href="#"><span class="niveau">À distance</span><div><h3>Formations en ligne</h3><p>Journalisme multimédia, climat et médias, management des médias.</p></div><span class="format">À votre rythme</span><span class="fl" aria-hidden="true">›</span></a>
-      <a href="#"><span class="niveau">Professionnels</span><div><h3>Formation continue</h3><p>Stages courts, VAE, accompagnement au financement.</p></div><span class="format">Toute l'année</span><span class="fl" aria-hidden="true">›</span></a>
+      <a href="#"><img src="img/icones/academie.webp" alt=""><span class="niveau">Après le bac</span><div><h3>Académie ESJ Lille</h3><p>Préparer les concours des écoles de journalisme, avec l'Université de Lille.</p></div><span class="format">À Lille</span><span class="fl" aria-hidden="true">›</span></a>
+      <a href="#"><img src="img/icones/proxi.webp" alt=""><span class="niveau">Bac +3</span><div><h3>Licences professionnelles</h3><p>Journalisme de sport, journalisme de proximité à Lille et à Nancy.</p></div><span class="format">En alternance</span><span class="fl" aria-hidden="true">›</span></a>
+      <a href="formation-diplome-generaliste.html"><img src="img/icones/master.webp" alt=""><span class="niveau">Bac +5</span><div><h3>Diplôme généraliste, grade master</h3><p>Deux ans, six spécialisations, double diplôme avec Sciences Po Lille.</p></div><span class="format">75 étudiants par promotion</span><span class="fl" aria-hidden="true">›</span></a>
+      <a href="#"><img src="img/icones/edc.webp" alt=""><span class="niveau">Prépas</span><div><h3>Concours et oraux</h3><p>Prépa égalité des chances, prépa hybride, téléprépa, coaching des oraux.</p></div><span class="format">Sur place ou à distance</span><span class="fl" aria-hidden="true">›</span></a>
+      <a href="#"><img src="img/icones/multimedias.webp" alt=""><span class="niveau">À distance</span><div><h3>Formations en ligne</h3><p>Journalisme multimédia, climat et médias, management des médias.</p></div><span class="format">À votre rythme</span><span class="fl" aria-hidden="true">›</span></a>
+      <a href="#"><img src="img/icones/telepreparation.webp" alt=""><span class="niveau">Professionnels</span><div><h3>Formation continue</h3><p>Stages courts, VAE, accompagnement au financement.</p></div><span class="format">Toute l'année</span><span class="fl" aria-hidden="true">›</span></a>
     </div>
   </div>
 </section>
 
-<section class="section section-pierre" id="ecole" aria-labelledby="e-titre">
+<section class="section section-ecole" id="ecole" aria-labelledby="e-titre">
   <div class="wrap">
     <div class="modele">
       <div>
@@ -68,7 +69,7 @@ INDEX = """
 <section class="section" aria-labelledby="a-titre">
   <div class="wrap">
     <div class="section-head">
-      <h2 id="a-titre">Actualités</h2>
+      <h2 class="encart" id="a-titre">Actualités</h2>
       <a class="lien" href="actualites.html">Toutes les actualités</a>
     </div>
     <div class="actus">
@@ -90,7 +91,7 @@ INDEX = """
 <section class="section section-pierre" id="agenda" aria-labelledby="g-titre">
   <div class="wrap">
     <div class="section-head">
-      <h2 id="g-titre">Agenda</h2>
+      <h2 class="encart" id="g-titre">Agenda</h2>
       <a class="lien" href="#">Tout l'agenda</a>
     </div>
     <div class="agenda">
@@ -122,7 +123,7 @@ INDEX = """
       <h2 id="s-titre">Soutenir une école de journalisme indépendante</h2>
       <p>L'ESJ Lille vit de ses étudiants, de ses partenaires et de ses donateurs. Un don ou la taxe d'apprentissage financent les bourses, le matériel et la Prépa égalité des chances.</p>
     </div>
-    <div class="actions"><a class="btn btn-rouge" href="#">Faire un don</a><a class="btn btn-blanc" href="#">Entreprises</a></div>
+    <div class="actions"><a class="btn btn-rouge" href="#">Faire un don</a><a class="btn" href="#">Entreprises</a></div>
   </div>
 </section>
 """

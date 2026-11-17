@@ -1,25 +1,29 @@
-/* ESJ Lille — maquette de refonte
-   Polices auto-hébergées (aucun appel à Google Fonts) */
-@font-face{font-family:"Inter";src:url(../fonts/Inter-Regular.woff) format("woff");font-weight:400;font-display:swap}
-@font-face{font-family:"Inter";src:url(../fonts/Inter-Medium.woff) format("woff");font-weight:500;font-display:swap}
-@font-face{font-family:"Inter";src:url(../fonts/Inter-SemiBold.woff) format("woff");font-weight:600;font-display:swap}
-@font-face{font-family:"Inter Display";src:url(../fonts/InterDisplay-Bold.woff) format("woff");font-weight:700;font-display:swap}
-@font-face{font-family:"Inter Display";src:url(../fonts/InterDisplay-Black.woff) format("woff");font-weight:900;font-display:swap}
-@font-face{font-family:"Lora";src:url(../fonts/Lora-Var.woff) format("woff");font-weight:400 700;font-style:normal;font-display:swap}
-@font-face{font-family:"Lora";src:url(../fonts/Lora-Italic-Var.woff) format("woff");font-weight:400 700;font-style:italic;font-display:swap}
+/* ESJ Lille — maquette de refonte, charte graphique 2025 (esjlille/charte-graphique)
+   Polices auto-hébergées, aucun appel à Google Fonts */
+@font-face{font-family:"Oswald";src:url(../fonts/Oswald-Var.woff) format("woff");font-weight:200 700;font-display:swap}
+@font-face{font-family:"Roboto";src:url(../fonts/Roboto-Regular.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:"Roboto";src:url(../fonts/Roboto-Italic.woff) format("woff");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Roboto";src:url(../fonts/Roboto-Medium.woff) format("woff");font-weight:500;font-display:swap}
+@font-face{font-family:"Roboto";src:url(../fonts/Roboto-Bold.woff) format("woff");font-weight:600 700;font-display:swap}
+@font-face{font-family:"Dreaming Outloud";src:url(../fonts/DreamingOutloud.woff) format("woff");font-display:swap}
 
 :root{
-  --rouge:#CE1126;      /* rouge ESJ, relevé sur le site actuel */
-  --rouge-fonce:#A30C1D;
-  --encre:#000;
-  --texte:#2E2E2E;
-  --gris:#6B6F73;
-  --pierre:#ECEEF0;     /* fond de section, gris béton froid */
-  --ligne:#D5D8DB;
-  --blanc:#fff;
-  --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  --display:"Inter Display","Inter",system-ui,sans-serif;
-  --serif:"Lora",Georgia,"Times New Roman",serif;
+  /* Couleurs principales de la charte */
+  --rouge:#E3182C;
+  --rouge-fonce:#B8101F;
+  --encre:#0F2B40;      /* bleu marine */
+  --beige:#F6D3A5;
+  --creme:#FBF6F6;      /* blanc crème */
+  --texte:#282728;      /* gris foncé */
+  /* Dérivés */
+  --gris:#5F5B5D;
+  --pierre:#FFFFFF;
+  --ligne:#E6DAD4;
+  --blanc:#FBF6F6;
+  --sans:"Roboto",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --display:"Oswald","Arial Narrow",sans-serif;
+  --serif:"Roboto",system-ui,sans-serif;
+  --main:"Dreaming Outloud","Segoe Print",cursive;
   --max:1240px;
   --gut:clamp(20px,4vw,48px);
 }
@@ -270,3 +274,93 @@ table.frais{width:100%;border-collapse:collapse;font-size:16px;margin:16px 0 8px
 .partage a{font-size:14px;font-weight:600;padding:8px 12px;border:1px solid var(--ligne);text-decoration:none}
 
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+
+/* ===== Charte ESJ 2025 : surcharges ===== */
+h1,h2{text-transform:uppercase;font-weight:700;letter-spacing:.005em}
+h3{font-family:var(--display);font-weight:600;letter-spacing:.01em}
+.proto{background:var(--encre)}
+.site-header{background:#fff}
+.brand img{height:56px;width:auto}
+.btn{border-color:var(--encre);color:var(--encre)}
+.btn:hover{background:var(--encre);color:#fff}
+.btn-rouge{color:#fff}
+
+/* Encart titre (charte p. 12) : bloc marine en flèche */
+.encart{display:inline-block;background:var(--encre);color:#fff;padding:12px 44px 12px 20px;clip-path:polygon(0 0,calc(100% - 22px) 0,100% 50%,calc(100% - 22px) 100%,0 100%)}
+
+/* Hero : fond à motif de lettres + bandeau rouge latéral */
+.hero{position:relative;background:linear-gradient(rgba(251,246,246,.55),rgba(251,246,246,.55)),url(../img/fond-motif.webp) center/cover no-repeat var(--creme);padding-bottom:clamp(48px,6vw,80px)}
+.hero::before{content:"";position:absolute;left:0;top:0;bottom:0;width:clamp(8px,1.2vw,16px);background:var(--rouge)}
+.hero h1{font-size:clamp(54px,9vw,138px);line-height:.98;letter-spacing:0;max-width:14ch;color:var(--encre)}
+.kicker{font-family:var(--main);color:var(--rouge);font-size:clamp(26px,2.6vw,36px);margin:0 0 6px;line-height:1.1}
+.hero .ph{background-color:#fff}
+.jpo{margin-top:0!important}
+.jpo-date{font-family:var(--display);font-weight:700}
+.jpo-date small{font-family:var(--sans);font-weight:500}
+
+/* Parcours avec icônes de formation */
+.parcours{border-top:3px solid var(--encre)}
+.parcours a{grid-template-columns:96px 120px minmax(0,1fr) 200px 28px}
+.parcours img{width:84px;height:66px;object-fit:contain}
+.parcours h3{font-size:24px;text-transform:uppercase}
+@media (max-width:860px){.parcours a{grid-template-columns:72px 1fr;column-gap:16px}.parcours img{grid-row:span 3;width:64px}.parcours .niveau,.parcours div,.parcours .format{grid-column:2}}
+
+/* Section école : motif léger */
+.section-ecole{background:#fff}
+.modele dt{text-transform:uppercase;font-family:var(--display);font-size:24px}
+.frise{border-top:3px solid var(--encre)}
+.frise .an{font-family:var(--display);font-weight:700;letter-spacing:0;color:var(--encre)}
+.frise li::before{width:14px;height:14px;border-radius:50%}
+
+/* Cartes */
+.une h3,.grille-actus .carte.grande h3{text-transform:uppercase;letter-spacing:0}
+.carte p{font-family:var(--sans)}
+.liste-actus .carte h3,.grille-actus .carte h3{font-size:22px}
+.evt{background:#fff;border-top-width:6px}
+.evt time{font-family:var(--display);font-weight:700;letter-spacing:0;font-size:52px}
+.evt time small{font-family:var(--sans);text-transform:none}
+
+/* Citation : sous-titre manuscrit autorisé par la charte */
+.citation blockquote{font-family:var(--main);font-style:normal;color:var(--encre);font-size:clamp(32px,4vw,54px);line-height:1.15}
+.autres-temoins p{font-family:var(--sans);font-style:italic}
+
+/* Soutien et pied de page en marine */
+.soutien{background:var(--encre)}
+.soutien p{color:#D7DEE4}
+.site-footer{background:var(--encre);color:#D7DEE4;border-top:0}
+.site-footer h3{color:#fff;font-family:var(--display);text-transform:uppercase;font-size:17px;font-weight:600}
+.site-footer a{color:#D7DEE4}
+.site-footer a:hover{color:#fff}
+.site-footer .brand img{height:56px}
+.footer-bas{border-top-color:rgba(255,255,255,.18);color:#AEB9C2}
+
+/* Pages intérieures */
+.page-head h1{letter-spacing:0;line-height:1;color:var(--encre);max-width:18ch}
+.faits{border-top:3px solid var(--encre)}
+.faits dd{font-family:var(--display);font-weight:600}
+.prose h2{padding-left:18px;border-left:6px solid var(--rouge);letter-spacing:0}
+.prose p,.prose li{font-family:var(--sans);font-size:17.5px;line-height:1.7}
+.prose ul:not(.specs){list-style:none;padding-left:0}
+.prose ul:not(.specs) li{padding-left:28px;background:url(../img/point-rouge.webp) 0 .45em/14px no-repeat}
+.annees > div{background:#fff;border-top:6px solid var(--beige)}
+.annees h3{text-transform:uppercase}
+.prose .specs li{border-color:var(--encre);color:var(--encre);background:#fff}
+.etapes li::before{font-family:var(--display);font-weight:700}
+.contact-box{background:var(--beige);border-top-color:var(--rouge)}
+.lede{font-family:var(--sans);font-weight:400}
+.filtres button{background:#fff}
+.filtres button[aria-pressed="true"]{background:var(--encre);border-color:var(--encre)}
+.article-head h1{letter-spacing:0;line-height:1.02}
+.article-corps .prose > p:first-of-type::first-letter{font-family:var(--display);font-weight:700}
+.infos{border-top-color:var(--rouge);background:#fff;padding:20px}
+.ph{background-color:#fff;background-image:repeating-linear-gradient(135deg,transparent 0 22px,rgba(15,43,64,.05) 22px 23px)}
+.une .ph,.grille-actus .ph,.article-fig .ph{background-color:#F3E7DD}
+.btn-blanc{border-color:#fff;color:#fff}
+.btn-blanc:hover{background:#fff;color:var(--rouge)}
+.brand img{height:64px}
+.parcours a{align-items:center}
+.hero-bas{align-items:center}
+.soutien{background:var(--beige);color:var(--texte)}
+.soutien h2{color:var(--encre)}
+.soutien p{color:var(--texte)}
