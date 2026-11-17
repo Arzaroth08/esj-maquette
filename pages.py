@@ -11,7 +11,7 @@ INDEX = """
           <a class="btn" href="agenda.html">Venir nous rencontrer</a>
         </div>
       </div>
-      <div class="ph" role="img" aria-label="Photo à venir"><span>Photo à venir : étudiants en reportage, ou façade de l'école</span></div>
+      <img class="photo" src="https://esj-lille.fr/wp-content/uploads/2023/12/esj-lille-ecole-superieure-de-journalisme-reconnue-1024x683.jpg" alt="Une étudiante de l'ESJ Lille lit un journal dans la cour de l'école" decoding="async">
     </div>
   </div>
 </section>
@@ -74,7 +74,7 @@ INDEX = """
     </div>
     <div class="actus">
       <a class="carte une" href="article.html">
-        <div class="ph"><span>Photo à venir : Zeinab Badawi</span></div>
+        <div class="ph"><span>Portrait de Zeinab Badawi : photo et droits à fournir par la communication</span></div>
         <div class="meta"><span class="cat">Conférence</span><time datetime="2026-11-09">9 novembre 2026</time></div>
         <h3>Zeinab Badawi à l'ESJ Lille : une autre histoire de l'Afrique</h3>
         <p>L'ancienne présentatrice de la BBC présente son livre le 23 novembre, lors d'une conférence ouverte au public et coorganisée avec Sciences Po Lille.</p>
@@ -227,23 +227,23 @@ ACTUS = """
 <div class="wrap" style="padding-bottom:clamp(64px,8vw,112px)">
   <div class="grille-actus">
     <a class="carte grande" href="article.html" data-cat="conference">
-      <div class="ph"><span>Photo à venir : Zeinab Badawi</span></div>
+      <div class="ph"><span>Portrait de Zeinab Badawi : photo et droits à fournir par la communication</span></div>
       <div class="meta"><span class="cat">Conférence</span><time datetime="2026-11-09">9 novembre 2026</time></div>
       <h3>Zeinab Badawi à l'ESJ Lille : une autre histoire de l'Afrique</h3>
       <p>Conférence ouverte au public le 23 novembre, coorganisée avec Sciences Po Lille.</p>
     </a>
     <a class="carte" href="#" data-cat="ecole">
-      <div class="ph"><span>Visuel #FreeGleizes</span></div>
+      <div class="ph"><span>Visuel de la campagne #FreeGleizes (RSF)</span></div>
       <div class="meta"><span class="cat">École</span><time datetime="2026-11-13">13 novembre 2026</time></div>
       <h3>#FreeGleizes : l'ESJ Lille se mobilise</h3>
     </a>
     <a class="carte" href="#" data-cat="admissions">
-      <div class="ph"><span>Photo à venir</span></div>
+      <img class="photo" src="https://esj-lille.fr/wp-content/uploads/2026/11/esj-lille-etudiant-e-s-octobre-2024119-1024x683.jpg" alt="Une étudiante travaille sur son ordinateur" loading="lazy" decoding="async">
       <div class="meta"><span class="cat">Admissions</span><time datetime="2026-11-09">9 novembre 2026</time></div>
       <h3>Inscriptions 2026-2027 : préparez votre candidature dès maintenant</h3>
     </a>
     <a class="carte" href="#" data-cat="evenement">
-      <div class="ph"><span>Photo à venir</span></div>
+      <img class="photo" src="https://esj-lille.fr/wp-content/uploads/2026/09/JPO-ESJ-Lille-ENN-Lille-NOV-202562-scaled-480x290.jpg" alt="Échanges entre visiteurs et étudiants lors d'une journée portes ouvertes" loading="lazy" decoding="async">
       <div class="meta"><span class="cat">Événement</span><time datetime="2026-11-09">9 novembre 2026</time></div>
       <h3>Journée portes ouvertes en ligne le 12 décembre</h3>
     </a>
@@ -261,7 +261,7 @@ ARTICLE = """
     <p class="lede">La journaliste britannique présente son livre lors d'une conférence en anglais, ouverte au public, le lundi 23 novembre.</p>
   </header>
   <figure class="article-fig">
-    <div class="ph"><span>Photo à venir : portrait de Zeinab Badawi (crédit à préciser)</span></div>
+    <div class="ph"><span>Portrait de Zeinab Badawi : photo et droits à fournir par la communication</span></div>
     <figcaption>Légende et crédit photo.</figcaption>
   </figure>
   <div class="article-corps" style="padding-bottom:clamp(64px,8vw,112px)">

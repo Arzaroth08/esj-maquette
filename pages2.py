@@ -277,7 +277,7 @@ ECOLE = page_detail(
 </dl></div>"""),
         ("organisation", "Organisation", f"""<p>{av("Présenter la gouvernance : président, conseil d'administration, direction générale, direction des études.")}</p>
 <p><a class="lien" href="equipe.html">Qui contacter à l'école</a></p>"""),
-        ("locaux", "Les locaux", f"""<div class="ph" style="min-height:280px;margin-bottom:16px"><span>Photo à venir : studios télé et radio</span></div>
+        ("locaux", "Les locaux", f"""<img class="photo" src="https://esj-lille.fr/wp-content/uploads/2023/05/36-shootingESJ2_20211026-NLEE5288-2.webp" alt="La façade en briques de l'ESJ Lille" loading="lazy" decoding="async">
 <p>Au 50 rue Gauthier-de-Châtillon à Lille : salle de rédaction, studios de télévision et de radio, grand amphithéâtre. {av("Compléter : équipements, centre de documentation.")}</p>"""),
         ("partenaires", "Partenaires", """<p>Université de Lille, Sciences Po Lille, IAE Lille, et des dizaines de rédactions partenaires pour les stages et l'alternance. L'école est membre de la CEJ et de la Fesic, et labellisée Erasmus+.</p>"""),
         ("recrutement", "Nous rejoindre", f"""<p>{av("Lien vers les offres d'emploi et l'appel à intervenants.")}</p>"""),
@@ -326,7 +326,7 @@ VIE = page_detail(
     "Des médias étudiants, des associations et une ville étudiante : la vie à l'ESJ ne se limite pas aux cours.",
     [],
     [
-        ("medias", "Médias étudiants", f"""<div class="ph" style="min-height:260px;margin-bottom:16px"><span>Photo à venir : rédaction étudiante</span></div><p>{av("Présenter les médias étudiants et le magazine école.")}</p>"""),
+        ("medias", "Médias étudiants", f"""<img class="photo" src="https://esj-lille.fr/wp-content/uploads/2026/11/esj-lille-etudiant-e-s-octobre-2024119-1024x683.jpg" alt="Une étudiante travaille sur son ordinateur" loading="lazy" decoding="async"><p>{av("Présenter les médias étudiants et le magazine école.")}</p>"""),
         ("associations", "Associations", f"""<p>{av("BDE, comité des fêtes, associations sportives et culturelles.")}</p>"""),
         ("logement", "Se loger et se restaurer", f"""<p>Un restaurant universitaire se trouve à côté de l'école. {av("Ajouter les conseils logement (CROUS, résidences partenaires).")}</p>"""),
         ("handicap", "Handicap", """<p>Une référente handicap accompagne les étudiants et les stagiaires pour adapter les cours et les examens. Contactez-la avant la rentrée.</p>"""),
@@ -405,7 +405,7 @@ EVENEMENT = f'''
     <h1>Journée portes ouvertes</h1>
     <p class="lede">Rencontrez l'équipe pédagogique et les étudiants, visitez les studios et posez toutes vos questions sur les formations et les concours.</p>
   </header>
-  <figure class="article-fig"><div class="ph"><span>Photo à venir : visiteurs dans les studios</span></div></figure>
+  <figure class="article-fig"><img class="photo" src="https://esj-lille.fr/wp-content/uploads/2024/12/esj-lille-jpo-3-fev_2638-1024x683.jpg" alt="Une intervenante au micro lors d'une journée portes ouvertes" loading="lazy" decoding="async"><figcaption>Journée portes ouvertes, février 2024.</figcaption></figure>
   <div class="article-corps" style="padding-bottom:clamp(64px,8vw,112px)">
     <div class="prose">
       <h2>Au programme</h2>

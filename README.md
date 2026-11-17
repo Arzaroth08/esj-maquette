@@ -19,3 +19,7 @@ Les passages surlignés en jaune (`.a-verifier`) sont à compléter ou confirmer
 ## Redirections
 
 `public/_redirects` liste la correspondance entre les anciennes URL de esj-lille.fr et la nouvelle arborescence (301). À reprendre tel quel au moment de la bascule.
+
+## Photos
+
+Les photos sont pour l'instant chargées depuis `esj-lille.fr/wp-content/uploads/` (maquette uniquement). Pour la mise en production : les récupérer en haute définition auprès de la communication, les convertir en WebP/AVIF et les héberger avec le site. Vérifier les droits à l'image des personnes photographiées.

@@ -384,3 +384,12 @@ h3{font-family:var(--display);font-weight:600;letter-spacing:.01em}
 .comparatif{min-width:640px}
 .page-head .lede:empty{display:none}
 .wrap.section{padding-left:var(--gut);padding-right:var(--gut)}
+
+/* Photos réelles */
+img.photo{width:100%;object-fit:cover;background:var(--pierre);display:block}
+.hero img.photo{height:clamp(260px,34vw,460px)}
+.une img.photo{height:clamp(240px,28vw,400px);margin-bottom:22px}
+.grille-actus img.photo{height:200px;margin-bottom:16px}
+.grille-actus .grande img.photo{height:clamp(240px,26vw,380px)}
+.article-fig img.photo{height:clamp(260px,42vw,560px)}
+.prose img.photo{height:clamp(220px,28vw,340px);margin-bottom:16px}
